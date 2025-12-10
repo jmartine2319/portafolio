@@ -1,0 +1,31 @@
+.inicioPantalla {
+  display: block;
+  align-items: center;
+  min-height: 30vh;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.agruparBotones {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.inicioTitulo {
+  color: #2d3a4a;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+.inicioTexto {
+  color: #4b5d6b;
+  font-size: 1.25rem;
+  margin-bottom: 0;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}

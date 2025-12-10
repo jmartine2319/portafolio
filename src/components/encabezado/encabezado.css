@@ -1,0 +1,26 @@
+.agruparNav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.agruparNav nav ul {
+  display: flex;
+  gap: 10px;
+  padding: 0;
+  margin: 0;
+}
+
+.botonesInicio {
+  background: #e0eafc;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1.2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.botonesInicio:hover {
+  background: #cfdef3;
+}
